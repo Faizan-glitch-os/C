@@ -1,16 +1,9 @@
 #include <stdio.h>
 
-int plus_one(int a);
-
 int main(){
-    int i = 11;
-    
-   int j = plus_one(i);
+    size_t size = sizeof("9f8");
 
-    printf("i: %d, j: %d\n", i, j);
+    printf("size of 5: %zu\n", size);
 
 }
 
-int plus_one(int a){
-    return a + 1;
-}
