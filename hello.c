@@ -1,8 +1,16 @@
 #include <stdio.h>
 
+int plus_one(int a);
+
 int main(){
-    int i, j;
-    for (i = 0, j = 99; i < 100; i++, j--){
-        printf("i: %d, j: %d\n", i, j);
-    }
+    int i = 11;
+    
+   int j = plus_one(i);
+
+    printf("i: %d, j: %d\n", i, j);
+
+}
+
+int plus_one(int a){
+    return a + 1;
 }
