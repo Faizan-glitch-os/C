@@ -1,10 +1,20 @@
 #include <stdio.h>
 
+void increment(int* p);
+
 int main(){
     int i = 10;
     int *j = &i;
 
-    printf("i variable: %d\n i pointer: %p\n i variable value through de-referencing: %d", i, j, *j);
+    printf("i original value: %d\n", i);
+
+    increment(&i);
+
+    printf("i value after passed by reference to increment function: %d\n", i);
 
 }
 
+
+void increment(int* p){
+    *p = *p + 1;
+}
