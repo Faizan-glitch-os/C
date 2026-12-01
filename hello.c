@@ -1,9 +1,9 @@
 #include <stdio.h>
 
 int main(){
-    size_t size = sizeof("9f8");
+    int i = 10;
 
-    printf("size of 5: %zu\n", size);
+    printf("i variable: %d\n i pointer: %p", i, (void *)&i);
 
 }
 
