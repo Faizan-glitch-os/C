@@ -1,22 +1,10 @@
 #include <stdio.h>
 
-void double_it(int *a, int len);
-
 int main(){
-    int a[5] = {12, 34, 56, 78, 90};
+    char s[] = "Kana Nana";
 
-    double_it(a, 5);
-
-    for (int i = 0; i < 5; i++){
-        printf("%d\n", a[i]);
-    }
+    s[0] = 's';
+    printf("pointer to char: %s", s);
 
 }
 
-
-void double_it(int *a, int len){
-    for(int i = 0; i < len; i++){
-    
-        a[i] *= 2;
-}
-}
