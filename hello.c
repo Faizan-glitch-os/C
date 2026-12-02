@@ -1,14 +1,33 @@
 #include <stdio.h>
 
+void times2(int *a, int len);
+void times3(int a[], int len);
+void times4(int a[5], int len);
+
 int main(){
-    int a[8] = {12, 34, 44, [6] = 5555555, 56};
+    int a[5] = {12, 34, 56, 78, 90};
 
-    int i;
+    times2(a, 5);
+    times3(a, 5);
+    times4(a, 5);
 
-    for (i = 0; i < sizeof a / sizeof(int); i++){
-        printf("%d\n", a[i]);
+}
+
+
+void times2(int *a, int len){
+    for(int i = 0; i < len; i++){
+    printf("times 2: %d\n", a[i] * 2);
     }
+}
 
-    printf("at index 5: %d", a[5]);
+void times3(int a[], int len){
+for(int i = 0; i < len; i++){
+    printf("times 3: %d\n", a[i] * 3);
+    }
+}
 
+void times4(int a[5], int len){
+for(int i = 0; i < len; i++){
+    printf("times 4: %d\n", a[i] * 4);
+    }
 }
