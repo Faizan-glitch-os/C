@@ -1,20 +1,18 @@
 #include <stdio.h>
 
-int strleng(char *s){
+int strleng(char *s) {
 
-    int count = 0;
+  int count = 0;
 
-    while(s[count] != '\0'){
-        count++;
-    }
+  while (s[count] != '\0') {
+    count++;
+  }
 
-    return count;
+  return count;
 }
 
-int main(){
-    char s[] = "Kana Nana";
+int main() {
+  char s[] = "Kana Nana";
 
-    printf("string length is: %zu", strleng(s));
-
+  printf("string length is: %d", strleng(s));
 }
-
