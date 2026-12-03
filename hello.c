@@ -1,18 +1,18 @@
 #include <stdio.h>
 
-int strleng(char *s) {
-
-  int count = 0;
-
-  while (s[count] != '\0') {
-    count++;
-  }
-
-  return count;
-}
+struct student {
+  char *name;
+  int rollNo;
+  char *email;
+};
 
 int main() {
-  char s[] = "Kana Nana";
+  struct student faizan;
+  faizan.name = "Faizan Ahmad";
+  faizan.rollNo = 16;
+  faizan.email = "faizan@kaka.com";
 
-  printf("string length is: %d", strleng(s));
+  printf("Student Name: %s\n", faizan.name);
+  printf("Student Name: %s\n", faizan.email);
+  printf("Student Name: %d\n", faizan.rollNo);
 }
