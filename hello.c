@@ -2,12 +2,11 @@
 
 int main() {
   FILE *fp;
-
+  int c;
   fp = fopen("hello.txt", "r");
 
-  char c = fgetc(fp);
-
-  printf("%c\n", c);
-
+  while ((c = fgetc(fp)) != EOF) {
+    printf("%c", c);
+  }
   fclose(fp);
 }
