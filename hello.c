@@ -8,4 +8,6 @@ int main() {
   char c = fgetc(fp);
 
   printf("%c\n", c);
+
+  fclose(fp);
 }
