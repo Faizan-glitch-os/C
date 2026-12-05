@@ -2,14 +2,14 @@
 
 int main() {
   FILE *fp;
-  char name[1234];
-  int mass;
-  float length;
+  char name[12] = "Faizan";
 
-  fp = fopen("whale.txt", "r");
+  fp = fopen("output.txt", "w");
 
-  while ((fscanf(fp, "%s %f %d", name, &length, &mass)) != EOF) {
-    printf("Name: %s Length: %.1f Mass: %d\n", name, length, mass);
-  }
+  fputc('C', fp);
+  fputc('\n', fp);
+  fprintf(fp, "Name: %s\n", name);
+  fputs("const char *restrict s", fp);
+
   fclose(fp);
 }

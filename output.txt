@@ -1,0 +1,3 @@
+C
+Name: Faizan
+const char *restrict s
