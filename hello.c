@@ -1,13 +1,17 @@
 #include <stdio.h>
 
-int main() {
-  FILE *fp;
-  char bytes;
+int strln(char *s) {
+  char *p = s;
 
-  fp = fopen("bytes.bin", "rb");
-
-  while (fread(&bytes, sizeof(char), 1, fp) > 0) {
-    printf("%d\n", bytes);
+  while (*p != '\0') {
+    p++;
   }
-  fclose(fp);
+
+  return p - s;
+}
+
+int main() {
+
+  int ln = strln("Pakistan");
+  printf("length: %d\n", ln);
 }
