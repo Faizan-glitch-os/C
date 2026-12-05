@@ -2,11 +2,12 @@
 
 int main() {
   FILE *fp;
-  int c;
-  fp = fopen("hello.txt", "r");
+  char c[1234];
+  int line = 0;
+  fp = fopen("quote.txt", "r");
 
-  while ((c = fgetc(fp)) != EOF) {
-    printf("%c", c);
+  while ((fgets(c, sizeof c, fp)) != NULL) {
+    printf("%d %s", ++line, c);
   }
   fclose(fp);
 }
