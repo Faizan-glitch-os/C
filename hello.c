@@ -2,12 +2,14 @@
 
 int main() {
   FILE *fp;
-  char c[1234];
-  int line = 0;
-  fp = fopen("quote.txt", "r");
+  char name[1234];
+  int mass;
+  float length;
 
-  while ((fgets(c, sizeof c, fp)) != NULL) {
-    printf("%d %s", ++line, c);
+  fp = fopen("whale.txt", "r");
+
+  while ((fscanf(fp, "%s %f %d", name, &length, &mass)) != EOF) {
+    printf("Name: %s Length: %.1f Mass: %d\n", name, length, mass);
   }
   fclose(fp);
 }
