@@ -1,11 +1,10 @@
 #include <stdio.h>
+#include <string.h>
 
 int main() {
-  int array[4] = {12, 34, 56, 78};
-
-  int *p = &array[0];
-
-  for (int i = 0; i < 4; i++) {
-    printf("%d\n", *(p + i));
-  }
+  char string[] = "pakistan";
+  char copy[34];
+  memcpy(copy, string, strlen(string));
+  printf("string length: %zu\n", strlen(copy));
+  printf("string: %s\n", copy);
 }
