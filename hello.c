@@ -1,17 +1,11 @@
 #include <stdio.h>
 
-int strln(char *s) {
-  char *p = s;
-
-  while (*p != '\0') {
-    p++;
-  }
-
-  return p - s;
-}
-
 int main() {
+  int array[4] = {12, 34, 56, 78};
 
-  int ln = strln("Pakistan");
-  printf("length: %d\n", ln);
+  int *p = &array[0];
+
+  for (int i = 0; i < 4; i++) {
+    printf("%d\n", *(p + i));
+  }
 }
