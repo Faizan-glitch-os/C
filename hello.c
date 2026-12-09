@@ -1,21 +1,32 @@
 #include <stdio.h>
-#include <string.h>
+#include <stdlib.h>
 
-void *my_memcpy(void *src, void *dest, size_t byte_count) {
-  char *s = src;
-  char *d = dest;
+struct animal {
+  char *name;
+  int legs;
+};
 
-  while (byte_count--) {
-    *d++ = *s++;
+int compar(const void *elem1, const void *elem2) {
+  const struct animal *animal1 = elem1;
+  const struct animal *animal2 = elem2;
+
+  if (animal1->legs > animal2->legs) {
+    return 1;
+  } else {
+    return -1;
   }
 
-  return dest;
+  return 0;
 }
 
 int main() {
-  char string[] = "pakistan";
-  char copy[9];
-  my_memcpy(&string, &copy, 8);
-  printf("string length: %zu\n", strlen(copy));
-  printf("string: %s\n", copy);
+  struct animal a[3] = {{.name = "Monkey", .legs = 2},
+                        {.name = "Antelope", .legs = 4},
+                        {.name = "Snake", .legs = 0}};
+
+  qsort(a, 3, sizeof(struct animal), compar);
+
+  for (int i = 0; i < 3; i++) {
+    printf("%d: %s\n", a[i].legs, a[i].name);
+  }
 }
