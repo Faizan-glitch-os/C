@@ -5,8 +5,8 @@ int main(int argc, char *argv[]) {
   int sum = 0;
   printf("file name: %s\n", argv[0]);
 
-  for (int i = 1; i < argc; i++) {
-    int toInt = strtol(argv[i], NULL, 10);
+  for (char **p = argv + 1; *p != NULL; p++) {
+    int toInt = strtol(*p, NULL, 10);
     sum += toInt;
   }
 
