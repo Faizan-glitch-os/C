@@ -1,8 +1,8 @@
+
 #include <stdio.h>
+#define stringifty(a, ...) printf("%d and others: %s\n", a, #__VA_ARGS__)
 
-#define STRINGIFY(a) printf("%s = %d\n", #a, a)
-
-int main(void) {
+int main() {
   int a = 5;
-  STRINGIFY(a);
+  stringifty(a, 1, 3, 4);
 }
