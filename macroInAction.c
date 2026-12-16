@@ -1,6 +1,7 @@
 
 #include <stdio.h>
-#define stringifty(a, ...) printf("%d and others: %s\n", a, #__VA_ARGS__)
+#define stringifty(a, ...)                                                     \
+  printf("%s = %d and others: %s\n", #a, a, #__VA_ARGS__)
 
 int main() {
   int a = 5;
