@@ -1,5 +1,8 @@
 #include <stdio.h>
 
-#define SQR(x) ((x) * (x))
+#define STRINGIFY(a) printf("%s = %d\n", #a, a)
 
-int main(void) { printf("%d\n", SQR(4 + 3)); }
+int main(void) {
+  int a = 5;
+  STRINGIFY(a);
+}
